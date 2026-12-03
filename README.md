@@ -6,13 +6,10 @@ Coding Test Hub 2.0 — 직접 작성한 코딩테스트 풀이와 학습 기록
 
 | 플랫폼 | 문제 파일 예시 | 시작 템플릿 |
 | --- | --- | --- |
-| Codetree | `codetree/novice-low/CT_slug.py` | `templates/codetree_template.py` |
-| Baekjoon | `baekjoon/bronze/BOJ_번호_문제명.py` | `templates/baekjoon_template.py` |
 | SWEA | `swea/d1/SWEA_번호_문제명.py` | `templates/swea_template.py` |
 | Programmers | `programmers/lv0/PG_번호_문제명.py` | `templates/programmers_template.py` |
-| LeetCode | `leetcode/easy/LC_번호_문제명.py` | `templates/leetcode_template.py` |
 
-코드트리는 공식 URL slug를 소문자 하이픈 원문 그대로 사용합니다. 나머지는 플랫폼 공식 문제 번호를 사용합니다. 난이도를 모르면 unsorted(백준은 unrated)를 사용합니다. 기존 문제 파일·템플릿·notes를 보존합니다. SQL은 프로그래머스·LeetCode만 지원합니다.
+Python은 프로그래머스와 SWEA를 사용합니다. 코드트리와 백준은 Java 저장소에서 관리하며 LeetCode는 사용하지 않습니다.
 
 ## 풀이 및 자동 업로드
 
@@ -27,7 +24,7 @@ Coding Test Hub 2.0 — 직접 작성한 코딩테스트 풀이와 학습 기록
 
 4. 로컬 자동 업로드 프로그램이 켜져 있으면 60초 주기로 새 파일을 검사하고 마지막 수정 후 최소 10초가 지난 파일만 처리합니다. 허용 경로/확장자·메타데이터·중복 ID·민감정보 패턴·Git 상태를 확인합니다.
 5. 새 문제 파일 하나만 커밋하며, 원격과 로컬 HEAD가 같은 main 브랜치일 때에만 정상 Push합니다. 이미 커밋된 파일의 수정, 수동 스테이징 파일, 설치 전에 존재한 미변경 파일은 자동 처리하지 않습니다.
-6. Notion은 GitHub에 실제 올라간 파일과 메타데이터를 기준으로 요청 시 동기화합니다. 채점·소요 시간·풀이 방식 등 미확인 값은 추정하지 않습니다.
+6. Notion은 GitHub에 실제 올라간 파일과 메타데이터를 기준으로 예약 동기화 또는 요청 시 동기화합니다. 채점·소요 시간·풀이 방식 등 미확인 값은 추정하지 않습니다.
 
 자동 업로드가 정답을 판정하는 것은 아닙니다. AC 표시는 사용자가 실제 채점 통과를 확인했다는 뜻입니다. 공개 저장소에는 본인이 작성한 코드만 올리고 개인정보·인증키·문제 전문·유료 해설을 넣지 마세요. 민감정보 패턴 검사에 모든 비밀값이 걸리는 것은 아닙니다.
 
