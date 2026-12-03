@@ -6,24 +6,24 @@ Coding Test Hub 2.0 — 직접 작성한 코딩테스트 풀이와 학습 기록
 
 | 플랫폼 | 문제 파일 예시 | 시작 템플릿 |
 | --- | --- | --- |
-| Codetree | \`codetree/novice-low/CT_slug.py\` | \`templates/codetree_template.py\` |
-| Baekjoon | \`baekjoon/bronze/BOJ_번호_문제명.py\` | \`templates/baekjoon_template.py\` |
-| SWEA | \`swea/d1/SWEA_번호_문제명.py\` | \`templates/swea_template.py\` |
-| Programmers | \`programmers/lv0/PG_번호_문제명.py\` | \`templates/programmers_template.py\` |
-| LeetCode | \`leetcode/easy/LC_번호_문제명.py\` | \`templates/leetcode_template.py\` |
+| Codetree | `codetree/novice-low/CT_slug.py` | `templates/codetree_template.py` |
+| Baekjoon | `baekjoon/bronze/BOJ_번호_문제명.py` | `templates/baekjoon_template.py` |
+| SWEA | `swea/d1/SWEA_번호_문제명.py` | `templates/swea_template.py` |
+| Programmers | `programmers/lv0/PG_번호_문제명.py` | `templates/programmers_template.py` |
+| LeetCode | `leetcode/easy/LC_번호_문제명.py` | `templates/leetcode_template.py` |
 
 코드트리는 공식 URL slug를 소문자 하이픈 원문 그대로 사용합니다. 나머지는 플랫폼 공식 문제 번호를 사용합니다. 난이도를 모르면 unsorted(백준은 unrated)를 사용합니다. 기존 문제 파일·템플릿·notes를 보존합니다. SQL은 프로그래머스·LeetCode만 지원합니다.
 
 ## 풀이 및 자동 업로드
 
 1. 플랫폼별 템플릿을 문제 경로로 복사하고 실제 문제 ID, 제목, 난이도, URL, 풀이 날짜를 작성합니다.
-2. 작성 중에는 \`[Result]: PENDING\` 상태를 유지합니다.
+2. 작성 중에는 `[Result]: PENDING` 상태를 유지합니다.
 3. 실제 플랫폼 채점을 통과했을 때만 첫 25줄에 아래처럼 정확한 문제 ID와 AC 표시를 넣어 저장합니다.
 
-\`\`\`python
+```python
 # [Problem ID]: PG_123456
 # [Result]: AC
-\`\`\`
+```
 
 4. 로컬 자동 업로드 프로그램이 켜져 있으면 60초 주기로 새 파일을 검사하고 마지막 수정 후 최소 10초가 지난 파일만 처리합니다. 허용 경로/확장자·메타데이터·중복 ID·민감정보 패턴·Git 상태를 확인합니다.
 5. 새 문제 파일 하나만 커밋하며, 원격과 로컬 HEAD가 같은 main 브랜치일 때에만 정상 Push합니다. 이미 커밋된 파일의 수정, 수동 스테이징 파일, 설치 전에 존재한 미변경 파일은 자동 처리하지 않습니다.
@@ -33,9 +33,9 @@ Coding Test Hub 2.0 — 직접 작성한 코딩테스트 풀이와 학습 기록
 
 ## 커밋 규칙
 
-- 신규 문제 1개 = 커밋 1개: \`solve(pg): lv1 PG_123456 [cote-auto]\`
-- 수동 개선: \`refactor(pg): PG_123456 improve solution\`
-- 관리: \`notes: ...\`, \`templates: ...\`, \`docs: ...\`, \`chore: ...\`
+- 신규 문제 1개 = 커밋 1개: `solve(pg): lv1 PG_123456 [cote-auto]`
+- 수동 개선: `refactor(pg): PG_123456 improve solution`
+- 관리: `notes: ...`, `templates: ...`, `docs: ...`, `chore: ...`
 
 ## 학습 자료
 
